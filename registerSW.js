@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/player-press-lab/sw.js', { scope: '/player-press-lab/' })})}
